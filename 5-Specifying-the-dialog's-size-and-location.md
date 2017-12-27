@@ -10,3 +10,23 @@ Besides the setter methods, which allow to modify the appearance of a `MaterialD
 | `setMaxHeight(int):Builder`                                     | Sets the maximum height of the dialog in pixels.                                                                                                                                                           | `-1`, respectively `800dp` on tablets in portrait mode                                                            | Must be at least 1, respectively -1, if no maximum height should be set.                                                              |
 | `setMargin(int,int,int,int):Builder`                            | Sets the left, top, right and bottom margin of the dialog in pixels.                                                                                                                                       | `10dp` for all margins                                                                                          | All margins must be at least 0.                                                                                                       |
 | `setFitsSystemWindows(boolean,boolean,boolean,boolean):Builder` | Sets, whether the dialogs content should be inset at the left, top, right and bottom in order to prevent it from overlapping with the status and navigation bar when using a translucent fullscreen theme. | `true` for all values. When a header is shown, the content is not inset at the top                              | none                                                                                                                                  |
+
+The table below shows the theme attributes, which can be used in order to specify the size and location of a dialog as an alternative to the setter methods mentioned above. The attributes must be defined in the theme, which is applied on the dialog.
+
+| Theme atttribute                      | Description                                                            | Format    |
+|---------------------------------------|------------------------------------------------------------------------|-----------|
+| `materialDialogFullscreen`              | Specifies, whether the dialog should be shown fullscreen, or not.      | `boolean`   |
+| `materialDialogWidth`                   | Specifies the width of the dialog.                                     | `dimension` |
+| `materialDialogHeight`                  | Specifies the height of the dialog.                                    | `dimension` |
+| `materialDialogMaxWidth`                | Specifies the maximum width of the dialog.                             | `dimension` |
+| `materialDialogMaxHeight`               | Specifies the maximum height of the dialog.                            | `dimension` |
+| `materialDialogMarginLeft`              | Specifies the left margin of the dialog.                               | `dimension` |
+| `materialDialogMarginTop`               | Specifies the top margin of the dialog.                                | `dimension` |
+| `materialDialogMarginTop`               | Specifies the top margin of the dialog.                                | `dimension` |
+| `materialDialogMarginRight`             | Specifies the right margin of the dialog.                              | `dimension` |
+| `materialDialogMarginBottom`            | Specifies the bottom margin of the dialog.                             | `dimension` |
+| `materialDialogGravity`                 | Specifies the gravity of the dialog.                                   | `integer`   |
+| `materialDialogFitsSystemWindowsLeft`   | Specifies, whether the dialog's content should be inset at the left.   | `boolean`   |
+| `materialDialogFitsSystemWindowsTop`    | Specifies, whether the dialog's content should be inset at the top.    | `boolean`   |
+| `materialDialogFitsSystemWindowsRight`  | Specifies, whether the dialog's content should be inset at the right.  | `boolean`   |
+| `materialDialogFitsSystemWindowsBottom` | Specifies, whether the dialog's content should be inset at the bottom. | `boolean`   |
