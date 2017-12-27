@@ -11,7 +11,7 @@ setPositiveButton(int, OnClickListener):Builder
 
 The second parameter of all methods shown above allows to pass a listener, which therefore must implement the interface `DialogInterface.OnClickListener`, to the button. The listener is invoked when the user closes the dialog by clicking the corresponding button. A null reference can be passed to the methods, if no listener should be invoked. Even if no listener is registered, the dialog will be closed when the button is clicked.
 
-## Stacked buttons
+## 3.1 Stacked buttons
 
 By default the dialog's buttons are aligned horizontally, but as the "Material Design" guidelines introduced an alternative way of aligning a dialog's buttons, the builder's method `stackButtons(boolean):Builder` can be used to align the buttons vertically. The following screenshots shows a dialog, whose buttons are stacked:
 
