@@ -31,3 +31,18 @@ For configuring the dialog's title and message, methods, which are similar to th
 | `setFinishButtonText(CharSequence):Builder` `setFinishButtonText(int):Builder` | Sets the text of the finish button.                                                           | `R.string.finish_button_text`       | Must neither be null, nor empty. When specified as a resource ID, the ID must correspond to a valid string resource. |
 
 As an alternative to using the setter methods shown above, theme attributes, which are shown in the table below, can be used to change the appearance of the dialog.
+
+| Theme attribute                    | Description                                                                                              | Format    |
+|------------------------------------|----------------------------------------------------------------------------------------------------------|-----------|
+| `materialDialogTabPosition`          | Specifies the position of the dialogs' tabs.                                                             | `enum`      |
+| `materialDialogEnableTabLayout`      | Specifies, whether the dialog's tabs should be clickable, or not.                                        | `boolean`   |
+| `materialDialogShowTabLayout`        | Specifies, whether the dialog's tabs should be shown, or not.                                            | `boolean`   |
+| `materialDialogTabIndicatorHeight`   | Specifies the height of the indicator, which indicates the currently shown fragment.                     | `dimension` |
+| `materialDialogTabIndicatorColor`    | Specifies the color of the indicator, which indicates the currently shown fragment.                      | `color`     |
+| `materialDialogTabTextColor`         | Specifies the text color of the dialog's tabs.                                                           | `color`     |
+| `materialDialogTabSelectedTextColor` | Specifies the selected text color of the dialog's tabs.                                                  | color     |
+| `materialDialogEnableSwipe`          | Specifies, whether switching between the dialog's fragments is possible by using swipe gestures, or not. | `boolean`   |
+| `materialDialogShowButtonBar`        | Specifies, whether the dialog's buttons should be shown, or not.                                         | `boolean`   |
+| `materialDialogBackButtonText`       | Specifies the text of the back button.                                                                   | `string`    |
+| `materialDialogNextButtonText`       | Specifies the text of the next button.                                                                   | `string`    |
+| `materialDialogFinishButtonText`     | Specifies the text of the finish button.                                                                 | `string`    |
